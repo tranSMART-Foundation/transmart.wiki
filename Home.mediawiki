@@ -38,15 +38,15 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |-
 |[[transmart-core-db|transmart-core-db]]
-|transmart-core-api transmart-shared
+|transmart-core-api + transmart-shared
 |
 |-
 |[[transmart-core-db-tests|transmart-core-db-tests]]
-|transmart-core-api transmart-core
+|transmart-core-api + transmart-core
 |
 |-
 |[[transmart-mydas|transmart-mydas]]
-|transmart-core-api mydas
+|transmart-core-api + mydas
 |
 |-
 |[[transmart-java|transmart-java]]
@@ -58,19 +58,19 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |-
 |[[search-domain|search-domain]]
-|transmart-shared biomart-domain
+|transmart-shared + biomart-domain
 |
 |-
 |[[transmart-rest-api|transmart-rest-api]]
-|transmart-core-api transmart-shared transmart-core transmart-core-tests
+|transmart-core-api + transmart-shared + transmart-core + transmart-core-tests
 |
 |-
 |[[transmart-custom|transmart-custom]]
-|transmart-shared search-domain
+|transmart-shared + search-domain
 |
 |-
 |[[folder-management-plugin|folder-management-plugin]]
-|transmart-core search-domain
+|transmart-core + search-domain
 |
 |-
 |[[Rmodules|Rmodules]]
@@ -78,7 +78,7 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |-
 |[[spring-security-auth0|spring-security-auth0]]
-|transmart-shared transmart-core search-domain transmart-custom
+|transmart-shared + transmart-core + search-domain + transmart-custom
 |
 |-
 |[[IpaApi|IpaApi]]
@@ -86,11 +86,11 @@ The first release from this new repository has a working title of tranSMART vers
 |maven build
 |-
 |[[SmartR|SmartR]]
-|transmart-core-api transmart-core transmart-core-tests IpaApi
+|transmart-core-api + transmart-core + transmart-core-tests + IpaApi
 |
 |-
 |[[galaxy-export-plugin|galaxy-export-plugin]]
-|transmart-shared transmart-legacy-db Rmodules
+|transmart-shared + transmart-legacy-db + Rmodules
 |
 |-
 |[[transmart-metacore-plugin|transmart-metacore-plugin]]
@@ -98,15 +98,15 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |-
 |[[transmart-xnat-viewer|transmart-xnat-viewer]]
-|transmart-core-api search-domain
+|transmart-core-api + search-domain
 |
 |-
 |[[transmart-xnat-importer-plugin|transmart-xnat-importer-plugin]]
-|transmart-shared biomart-domain
+|transmart-shared + biomart-domain
 |
 |-
 |[[transmart-gwas-plugin|transmart-gwas-plugin]]
-|transmart-shared transmart-core transmart-legacy-db search-domain folder-management-plugin Rmodules
+|transmart-shared + transmart-core + transmart-legacy-db + search-domain + folder-management-plugin + Rmodules
 |
 |-
 |[[transmart-gwas-plink|transmart-gwas-plink]]
