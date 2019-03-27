@@ -31,7 +31,7 @@ The first release from this new repository has a working title of tranSMART vers
 |-
 |[[mydas|mydas]]
 |
-|
+|maven build
 |-
 |[[dalliance-plugin|dalliance-plugin]]
 |
@@ -83,7 +83,7 @@ The first release from this new repository has a working title of tranSMART vers
 |-
 |[[IpaApi|IpaApi]]
 |
-|
+|maven build
 |-
 |[[SmartR|SmartR]]
 |transmart-core-api transmart-core transmart-core-tests IpaApi
