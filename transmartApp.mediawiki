@@ -11,4 +11,4 @@ Use the grails 2.5.4 wrapper
 ./grailsw war
 </source>
 
-
+As this initiates some test code which may fail with unresolved references the first build may require the command to be repeated.
