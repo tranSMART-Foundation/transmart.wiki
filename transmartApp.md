@@ -1,0 +1,1 @@
+transmartApp is main tranSMART web interface. This is a grails application integrating all available plugins, with various plugins and features enable or disabled by settings in the Config.groovy configuration file.
