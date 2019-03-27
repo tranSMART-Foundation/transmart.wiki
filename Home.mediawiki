@@ -30,7 +30,7 @@ Plugin components
 |
 |-
 |[[mydas|mydas]]
-|mydas
+|
 |
 |-
 |[[dalliance-plugin|dalliance-plugin]]
@@ -46,7 +46,7 @@ Plugin components
 |
 |-
 |[[transmart-mydas|transmart-mydas]]
-|transmart-core-api
+|transmart-core-api mydas
 |
 |-
 |[[transmart-java|transmart-java]]
