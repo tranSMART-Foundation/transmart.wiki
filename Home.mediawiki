@@ -4,6 +4,8 @@ The first release from this new repository has a working title of tranSMART vers
 
 Main application
 
+transmartApp
+
 Plugin components
 
 transmart-core-api
