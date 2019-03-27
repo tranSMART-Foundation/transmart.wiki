@@ -2,5 +2,13 @@ transmartApp is main tranSMART web interface. This is a grails application integ
 
 == Source code ==
 
-[[GitHub|https://github.com/tranSMART-Foundation/transmart]]
+[[GitHub|https://github.com/tranSMART-Foundation/transmart/transmartApp]]
+
+== Build ==
+Use the grails 2.5.4 wrapper
+
+<source>
+./grailsw war
+</source>
+
 
