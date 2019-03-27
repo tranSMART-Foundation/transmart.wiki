@@ -85,7 +85,7 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |
 |-
-|[[SmartR|SmartR]]]
+|[[SmartR|SmartR]]
 |transmart-core-api transmart-core transmart-core-tests IpaApi
 |
 |-
