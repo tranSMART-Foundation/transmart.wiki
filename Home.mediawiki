@@ -4,7 +4,7 @@ The first release from this new repository has a working title of tranSMART vers
 
 Main application
 
-transmartApp
+[[transmartApp]|transmartApp]
 
 Plugin components
 
