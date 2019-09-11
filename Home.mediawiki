@@ -114,3 +114,19 @@ The first release from this new repository has a working title of tranSMART vers
 |
 |-
 |}
+
+== Additional components ==
+
+{|
+!Component
+!Category
+!Notes
+|-
+|[[transmart-data|transmart-data]]
+|Database and ETL
+|
+|-
+|[[transmart-etl|transmart-etl]]
+|ETL and loader
+|
+|}
