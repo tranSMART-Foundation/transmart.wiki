@@ -122,11 +122,29 @@ The first release from this new repository has a working title of tranSMART vers
 !Category
 !Notes
 |-
+|[[GWAVA|GWAVA]]
+|transmartApp
+|GWAVA viewer for GWAS analysis
+|-
+|[[RInterface|RInterface]]
+|Scripts to test and demonstrate the REST-API
+|-
+|[[Scripts|]]
+|Scripts to install a release distribution on clean Ubuntu and other systems
+|-
 |[[transmart-data|transmart-data]]
 |Database and ETL
-|
+|Creating a new database and defining ETL targets
 |-
 |[[transmart-etl|transmart-etl]]
 |ETL and loader
-|
+|Kettle scripts and dictionary loader
+|-
+|[[transmart-ICE|transmart-ICE]]
+|ETL
+|Sanofi ICE tool (formerly FCL4TRANSMART)
+|-
+|[[transmart-test|transmart-test]]
+|testing
+|Functional tests for the UI using Geb/Selenium
 |}
